@@ -1,6 +1,6 @@
 GENE EXPERSSION R
 
-#REPOSITORY OVERVIEW
+#REPOSITORY OVERVIEW-
 This repository contains R programming practice, exercises, and mini-projects focused on biological data analysis and bioinformatics.
 
 # Purpose
